@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0px;
+            box-sizing: border-box;
+        }
+      .navigation {
+        background-color: limegreen;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .quicklinks {
+        display: flex;
+        width: 50%;
+        justify-content: end;
+
+      }
+      .logo {
+        margin-left: 20px;
+      }
+      .quicklinks > li:hover {
+        background-color: red;
+        color:black;
+      }
+      .quicklinks > li {
+        list-style-type: none;
+        padding: 10px;
+        background-color: darkgrey;
+        color:white;
+        border: 2px solid black;
+        font-weight: bold;
+        width:300px;
+        text-align: center;
+
+      }
+    </style>
+  </head>
+  <body>
+    <div class="navigation">
+      <div class="logo">
+        <h1>LOGO</h1>
+      </div>
+        <div class="quicklinks">
+          <li>Home</li>
+          <li>About</li>
+          <li>Career</li>
+          <li>Help</li>
+          <li>More</li>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
